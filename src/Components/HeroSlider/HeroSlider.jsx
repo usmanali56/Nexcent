@@ -44,11 +44,11 @@ export default function HeroSlider() {
   const slide = slides[current];
 
   return (
-    <div className="w-full bg-[#F5F7FA] py-16 px-6 sm:px-12 lg:px-24 xl:px-32 overflow-hidden">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-16 lg:gap-24">
+    <div className="w-full bg-[#F5F7FA] py-12 sm:py-16 px-6 sm:px-10 lg:px-16 xl:px-24 overflow-hidden">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 md:gap-16 lg:gap-24">
         {/* Left side - text content */}
-        <div className="flex-1 max-w-lg">
-          <h1 className="text-4xl sm:text-5xl font-bold text-slate-800 leading-tight">
+        <div className="flex-1 max-w-lg text-center md:text-left">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-800 leading-tight">
             {slide.title}
             <br />
             <span className="text-green-600">{slide.highlight}</span>
@@ -62,11 +62,15 @@ export default function HeroSlider() {
         </div>
 
         {/* Right side - image */}
-        <div className="flex-1 flex justify-center">
+        <div className="flex-1 flex justify-center w-full">
           <img
+            key={current}
             src={slide.image}
             alt={slide.title}
-            className="w-full max-w-md h-auto rounded-lg"
+            loading="eager"
+            decoding="sync"
+            className="w-full max-w-md h-auto object-contain"
+            style={{ imageRendering: "auto" }}
           />
         </div>
       </div>

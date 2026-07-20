@@ -80,7 +80,7 @@ const Navbar = () => {
                 {link.label}
               </a>
             ))}
-            <button className="mt-2 w-full px-4 py-2 rounded-lg bg-green-400 text-white text-sm font-medium hover:bg-green-300 transition-colors">
+            <button className="mt-2 w-full px-4 py-2 rounded-lg bg-[#28cb8b] text-white text-sm font-medium hover:bg-green-300 transition-colors">
               Get Started
             </button>
           </div>
