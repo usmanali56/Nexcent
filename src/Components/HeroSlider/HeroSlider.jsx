@@ -47,7 +47,7 @@ export default function HeroSlider() {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 md:gap-16 lg:gap-24 mt-10">
         {/* Left side - text content */}
         <div className="flex-1 max-w-lg text-center md:text-left">
-          <h1 className="text-4xl sm:text-5xl font-semibold text-[#4D4D4D] leading-tight">
+          <h1 className="text-4xl  font-semibold text-[#4D4D4D] leading-tight">
             {slide.title}
             <br />
             <span className="text-[#4CAF4F]">{slide.highlight}</span>
