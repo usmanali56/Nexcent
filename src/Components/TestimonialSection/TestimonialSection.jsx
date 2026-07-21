@@ -5,6 +5,7 @@ import img2 from '../../assets/Logo (2).png'
 import img3 from '../../assets/Logo (6).png'
 import img4 from '../../assets/Logo (3).png'
 import img5 from '../../assets/Logo (4).png'
+import { Link } from 'react-router-dom'
 const TestimonialSection = () => {
   return (
     <div className='w-full bg-slate-50 py-14 px-6'>
@@ -47,9 +48,9 @@ const TestimonialSection = () => {
             <img src={img4}  className='h-6 w-auto opacity-80' />
             <img src={img5}  className='h-6 w-auto opacity-80' />
            
-            <a href="#" className='ml-2 flex items-center gap-1 text-[#4CAF4F] text-sm font-medium hover:underline'>
+            <Link to="/" className='ml-2 flex items-center gap-1 text-[#4CAF4F] text-sm font-medium hover:underline'>
               Meet all customers <span>→</span>
-            </a>
+            </Link>
           </div>
         </div>
 

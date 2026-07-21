@@ -2,6 +2,7 @@ import React from 'react'
 import { FaInstagram, FaDribbble, FaTwitter, FaYoutube } from "react-icons/fa";
 import { PiPaperPlaneRightLight } from "react-icons/pi";
 import logo from  '../../assets/Logo-white.png'
+import { Link } from 'react-router-dom';
 
 const companyLinks = ["About us", "Blog", "Contact us", "Pricing", "Testimonials"];
 const supportLinks = ["Help center", "Terms of service", "Legal", "Privacy policy", "Status"];
@@ -15,7 +16,9 @@ const Footer = () => {
         {/* Logo + copyright + socials */}
         <div className='col-span-2 md:col-span-1 lg:-ml-8'>
           <div className='flex items-center gap-2'>
+            <Link to='/'>
             <img src={logo} alt="" />
+            </Link>
           </div>
           <p className='mt-10 text-sm text-slate-400'>
             Copyright © 2020 Landify UI Kit.
@@ -25,12 +28,12 @@ const Footer = () => {
           <div className='mt-10 flex items-center gap-3'>
             {socials.map((Icon, i) => (
 
-              <a key={i}
-                href="#"
+              <Link key={i}
+                to="#"
                 className='h-8 w-8 flex items-center justify-center rounded-full bg-slate-700 hover:bg-slate-600 transition-colors'
               >
                 <Icon className='h-4 w-4 text-white' />
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -41,9 +44,9 @@ const Footer = () => {
           <ul className='space-y-3'>
             {companyLinks.map((link) => (
               <li key={link}>
-                <a href="#" className='text-sm text-slate-400 hover:text-white transition-colors'>
+                <Link to="#" className='text-sm text-slate-400 hover:text-white transition-colors'>
                   {link}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -55,9 +58,9 @@ const Footer = () => {
           <ul className='space-y-3'>
             {supportLinks.map((link) => (
               <li key={link}>
-                <a href="#" className='text-sm text-slate-400 hover:text-white transition-colors'>
+                <Link to="#" className='text-sm text-slate-400 hover:text-white transition-colors'>
                   {link}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
