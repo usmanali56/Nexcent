@@ -42,21 +42,20 @@ export default function HeroSlider() {
   };
 
   const slide = slides[current];
-
   return (
     <div className="w-full bg-[#F5F7FA] py-12 sm:py-16 px-6 sm:px-10 lg:px-16 xl:px-24 overflow-hidden">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 md:gap-16 lg:gap-24">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 md:gap-16 lg:gap-24 mt-10">
         {/* Left side - text content */}
         <div className="flex-1 max-w-lg text-center md:text-left">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-800 leading-tight">
+          <h1 className="text-4xl sm:text-5xl font-semibold text-[#4D4D4D] leading-tight">
             {slide.title}
             <br />
-            <span className="text-green-600">{slide.highlight}</span>
+            <span className="text-[#4CAF4F]">{slide.highlight}</span>
           </h1>
-          <p className="mt-4 text-slate-500 text-base">
+          <p className="mt-4 text-[#717171] text-base">
             {slide.description}
           </p>
-          <button className="mt-6 px-6 py-3 bg-green-600 text-white font-medium rounded-md hover:bg-green-700 transition-colors">
+          <button className="mt-6 px-6 py-3 bg-[#4CAF4F] text-white font-medium rounded-md hover:bg-green-700 transition-colors">
             {slide.buttonText}
           </button>
         </div>
@@ -69,7 +68,7 @@ export default function HeroSlider() {
             alt={slide.title}
             loading="eager"
             decoding="sync"
-            className="w-full max-w-md h-auto object-contain"
+            className="w-full lg:mt-20 max-w-md h-auto object-contain"
             style={{ imageRendering: "auto" }}
           />
         </div>

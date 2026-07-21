@@ -21,7 +21,7 @@ const TestimonialSection = () => {
 
         {/* Right content */}
         <div className='flex-1'>
-          <p className='text-sm text-slate-500 leading-relaxed'>
+          <p className='text-sm text-[#717171] leading-relaxed'>
             Maecenas dignissim justo eget nulla rutrum molestie. Maecenas
             lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu
             enim metus. Vivamus sed libero ornare, tristique quam in, gravida
@@ -35,8 +35,8 @@ const TestimonialSection = () => {
             amet magna.
           </p>
 
-          <p className='mt-4 font-semibold text-emerald-600'>Tim Smith</p>
-          <p className='text-sm text-slate-400'>British Dragon Boat Racing Association</p>
+          <p className='mt-4 font-semibold text-[#4CAF4F]'>Tim Smith</p>
+          <p className='text-sm text-[#89939E]'>British Dragon Boat Racing Association</p>
 
           {/* Logos row */}
           <div className='mt-6 flex items-center gap-6'>
@@ -47,7 +47,7 @@ const TestimonialSection = () => {
             <img src={img4}  className='h-6 w-auto opacity-80' />
             <img src={img5}  className='h-6 w-auto opacity-80' />
            
-            <a href="#" className='ml-2 flex items-center gap-1 text-emerald-600 text-sm font-medium hover:underline'>
+            <a href="#" className='ml-2 flex items-center gap-1 text-[#4CAF4F] text-sm font-medium hover:underline'>
               Meet all customers <span>→</span>
             </a>
           </div>

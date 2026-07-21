@@ -14,12 +14,12 @@ const StatsSection = () => {
       <div className='max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10'>
 
         {/* Left heading */}
-        <div className='text-left'>
-          <h2 className='text-3xl font-bold text-slate-800 leading-snug'>
+        <div className='text-center md:text-left'>
+          <h2 className='text-2xl font-semibold text-[#4D4D4D] leading-snug'>
             Helping a local <br />
-            <span className='text-emerald-600'>business reinvent itself</span>
+            <span className='text-[#4CAF4F]'>business reinvent itself</span>
           </h2>
-          <p className='mt-3 text-sm text-slate-500'>
+          <p className='mt-3 text-sm text-[#4D4D4D]'>
             We reached here with our hard work and dedication
           </p>
         </div>
@@ -28,10 +28,10 @@ const StatsSection = () => {
         <div className='grid grid-cols-2 gap-x-14 gap-y-8'>
           {stats.map(({ icon: Icon, value, label }) => (
             <div key={label} className='flex items-center gap-3'>
-              <Icon className='h-8 w-8 text-emerald-600' />
+              <Icon className='h-8 w-8 text-[#4CAF4F]' />
               <div className='text-left'>
-                <p className='text-xl font-bold text-slate-800'>{value}</p>
-                <p className='text-sm text-slate-500'>{label}</p>
+                <p className='text-xl font-bold text-[#4D4D4D]'>{value}</p>
+                <p className='text-sm text-[#717171]'>{label}</p>
               </div>
             </div>
           ))}
