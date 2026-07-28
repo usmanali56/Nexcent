@@ -21,7 +21,7 @@ const blogs = [
 const BlogSection = () => {
   return (
     <div className='w-full bg-white py-16 px-6'>
-      <div className='max-w-5xl mx-auto text-center'>
+      <div className='max-w-6xl mx-auto text-center'>
 
         <h2 className='text-2xl font-semibold text-[#4D4D4D]'>
           Caring is the new marketing

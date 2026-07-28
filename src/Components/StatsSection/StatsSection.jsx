@@ -14,7 +14,7 @@ const StatsSection = () => {
       <div className='max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10'>
 
         {/* Left heading */}
-        <div className='text-center md:text-left'>
+        <div className='text-center md:text-left md:-ml-6'>
           <h2 className='text-2xl font-semibold text-[#4D4D4D] leading-snug'>
             Helping a local <br />
             <span className='text-[#4CAF4F]'>business reinvent itself</span>

@@ -6,7 +6,7 @@ const PixelGrade = () => {
     <div className='w-full bg-white py-10 px-6'>
       <div className='max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center justify-between gap-10'>
 
-        <div className='w-full md:w-1/2 flex justify-center md:justify-start'>
+        <div className='w-full md:w-1/2 flex justify-center md:justify-start md:ml-8'>
           <img src={img} alt="" className='w-full max-w-xs md:max-w-sm' />
         </div>
 

@@ -16,13 +16,13 @@ Our Clients
 <p className='mt-3 text-[#717171] text-sm sm:text-base'>
 We have been working with some Fortune 500+ clients
 </p>
-<div className='mt-12 flex flex-wrap items-center justify-center gap-x-40 gap-y-8'>
-<img src={logo1} alt=""  className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
-<img src={logo2} alt=""  className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
-<img src={logo3} alt=""  className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
-<img src={logo4} alt=""  className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
-<img src={logo5} alt=""  className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
-<img src={logo6} alt=""  className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
+<div className='mt-12 grid grid-cols-3 sm:flex sm:flex-wrap lg:flex-nowrap items-center justify-items-center sm:justify-center gap-x-8 sm:gap-x-16 lg:gap-x-45 gap-y-8'>
+  <img src={logo1} alt="" className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
+  <img src={logo2} alt="" className='h-5 sm:h-7w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
+  <img src={logo3} alt="" className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
+  <img src={logo4} alt="" className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
+  <img src={logo5} alt="" className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
+  <img src={logo6} alt="" className='h-5 sm:h-7 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-80 hover:opacity-100'/>
 </div>
         </div>
       

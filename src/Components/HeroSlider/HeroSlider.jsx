@@ -12,16 +12,16 @@ const slides = [
     image: img1,
   },
   {
-    title: "Tips and tricks",
-    highlight: "for growth",
-    description: "Yahan doosri slide ka description likh dein.",
+    title: "Lessons and insights",
+    highlight: "from 8 years",
+    description: "Where to grow your business as a photographer: site or social media?",
     buttonText: "Register",
     image: img2,
   },
   {
-    title: "Meet our",
-    highlight: "expert team",
-    description: "Yahan teesri slide ka description likh dein.",
+    title: "Lessons and insights",
+    highlight: "from 8 years",
+    description: "Where to grow your business as a photographer: site or social media?",
     buttonText: "Register",
     image: img3,
   },
@@ -43,10 +43,10 @@ export default function HeroSlider() {
 
   const slide = slides[current];
   return (
-    <div className="w-full bg-[#F5F7FA] py-12 sm:py-16 px-6 sm:px-10 lg:px-16 xl:px-24 overflow-hidden">
+    <div className="w-full bg-[#F5F7FA] py-8 sm:py-11 px-6 sm:px-10 lg:px-16 xl:px-24 overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 md:gap-16 lg:gap-24 mt-10">
         {/* Left side - text content */}
-        <div className="flex-1 max-w-lg text-center md:text-left">
+        <div className="flex-1 max-w-lg text-center md:text-left md:ml-10">
           <h1 className="text-4xl  font-semibold text-[#4D4D4D] leading-tight">
             {slide.title}
             <br />
@@ -61,7 +61,7 @@ export default function HeroSlider() {
         </div>
 
         {/* Right side - image */}
-        <div className="flex-1 flex justify-center w-full">
+        <div className="flex-1 flex justify-center w-full lg:ml-14">
           <img
             key={current}
             src={slide.image}
