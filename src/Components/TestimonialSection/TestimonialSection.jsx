@@ -10,10 +10,10 @@ import { Link } from 'react-router-dom'
 const TestimonialSection = () => {
   return (
     <div className='w-full bg-slate-50 py-14 px-6'>
-      <div className='max-w-5xl mx-auto flex flex-col md:flex-row items-start gap-30'>
+      <div className='max-w-5xl mx-auto flex flex-col md:flex-row items-start gap-6 md:gap-30'>
 
         {/* Left image */}
-        <div className='w-full md:w-64 flex-shrink-0 flex justify-center md:justify-start md:-ml-12'>
+        <div className='w-full md:w-64 flex-shrink-0 flex justify-center md:justify-start md:-ml-18'>
           <img
             src={img}
             alt=""

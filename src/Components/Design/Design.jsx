@@ -11,7 +11,7 @@ const Design = () => {
         </div>
 
         <div className='w-full md:w-1/2 flex justify-center md:justify-end'>
-          <div className='max-w-md text-center md:text-left'>
+          <div className='max-w-md text-center md:text-left md:mr-20'>
             <h2 className='text-2xl sm:text-3xl font-semibold text-[#4D4D4D] leading-snug'>
               How to design your site footer like we did
             </h2>
